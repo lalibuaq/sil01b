@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_sil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_01a_sil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 452698,
+  "files": [
+    "aguila-resized.jpg",
+    "aguila.mp3",
+    "canario-resized.jpg",
+    "canario.mp3",
+    "colibri-resized.jpg",
+    "colibri.mp3",
+    "cuervo-resized.jpg",
+    "cuervo.mp3",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "pato-resized.jpg",
+    "pato.mp3",
+    "portada_silabico_2.png",
+    "prelit_01a_sil.jclic",
+    "prelit_01a_sil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "zopilote-resized.jpg",
+    "zopilote.mp3"
+  ]
+}
